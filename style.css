@@ -1,0 +1,69 @@
+/* body {
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.m{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: block;
+    order: 3;
+}
+.n{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(23, 216, 39) ;
+    display: block;
+    order: 1;
+}
+.s{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    display: block;
+    order: 2;
+} */
+.cal{
+    width: 400px;
+    height: 500px;
+    background-color: rgba(10, 55, 107, 0.575);
+    border-radius: 40px;
+    padding: 5% 15px;
+    border: 2px solid rgb(8, 5, 46);
+    box-shadow: 0px 10px 10px 10px rgba(8, 47, 219, 0.473);
+    margin: auto;
+    
+
+}
+.cal .blasma{
+    width: 95%;
+    height: 100px;
+    background-color: rgba(23, 55, 238, 0.61);
+    border-radius: 10px;
+    margin: auto;
+}
+.cal .col1{
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    margin-top: 10px;
+    color: rgb(0, 225, 255);
+
+
+}
+.col1 div{ 
+    width: 75px;
+    height:75px;
+    background-color: azure; 
+    margin: 5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(6, 9, 26, 0.829);
+    box-shadow: 2px 2px 8px 2px rgb(17, 5, 61);
+    font-size: 30px;
+    color: rgb(0, 255, 128);
+}
